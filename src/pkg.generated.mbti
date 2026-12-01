@@ -29,11 +29,12 @@ pub fn uint64_max() -> UInt64
 // Errors
 
 // Types and methods
+#derive(Eq, @debug.Debug)
 pub(all) struct BitVector {
   data : FixedArray[UInt64]
   length : Int32
   last_mask : UInt64
-} derive(Eq, @debug.Debug)
+}
 pub fn BitVector::bitwise_and(Self, Self) -> Self
 pub fn BitVector::bitwise_not(Self) -> Self
 pub fn BitVector::bitwise_or(Self, Self) -> Self
