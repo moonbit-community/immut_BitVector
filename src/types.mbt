@@ -1,4 +1,5 @@
 ///|
+#derive(Eq, Debug)
 pub(all) struct BitVector {
   /// Underlying array storing bit data, each UInt64 stores 64 bits
   data : FixedArray[UInt64]
@@ -6,4 +7,4 @@ pub(all) struct BitVector {
   length : Int32
   /// Optimization constant, recording the number of valid bits in the last UInt64
   last_mask : UInt64
-} derive(Eq, Debug) ///|
+} ///|
